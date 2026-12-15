@@ -11,4 +11,7 @@ It draws the number itself during playing game.
 
 Hope you have fun!
 
+Link for Game playing.....
+https://wachrod.github.io/NumberSliderHTML/
+
 
